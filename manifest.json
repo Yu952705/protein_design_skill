@@ -1,0 +1,25 @@
+{
+  "name": "codex-skills-lab",
+  "description": "Reusable Codex skills for the research group.",
+  "default_install_dir": "~/.codex/skills",
+  "skills": [
+    "0_paper-writing",
+    "1_consurf-analysis",
+    "2_structure-prep",
+    "3_pocket-tunnel-analysis",
+    "4_molecular-docking",
+    "5_dlkcat-prediction",
+    "6_ligandmpnn-design",
+    "7_pyrosetta-enzyme",
+    "8_literature-search",
+    "9_math-modeling",
+    "10_metal-protein-md",
+    "dlkcat-inference",
+    "literature-search",
+    "math-modeling",
+    "metal-protein-md",
+    "paper-writing",
+    "pyrosetta-enzyme"
+  ]
+}
+
