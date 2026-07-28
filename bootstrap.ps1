@@ -35,8 +35,7 @@ function Install-CodexSkillsFromGitHub {
   }
 }
 
-$DefaultRepo = "__REPOSITORY_FULL_NAME__"
+$DefaultRepo = "Yu952705/protein_design_skill"
 if ($DefaultRepo -ne "__REPOSITORY_FULL_NAME__") {
   Install-CodexSkillsFromGitHub -Repo $DefaultRepo -Branch "main" -Force
 }
-

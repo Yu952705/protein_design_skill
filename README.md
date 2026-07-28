@@ -4,25 +4,25 @@
 
 ## 一键安装
 
-仓库上传到 GitHub 后，把下面命令里的 `YOUR_GITHUB_ACCOUNT/codex-skills-lab` 替换成真实仓库名。
+下面命令会从 GitHub 下载本仓库并安装到本机 Codex skills 目录。
 
 Windows PowerShell:
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -Command "irm https://raw.githubusercontent.com/YOUR_GITHUB_ACCOUNT/codex-skills-lab/main/bootstrap.ps1 | iex; Install-CodexSkillsFromGitHub -Repo YOUR_GITHUB_ACCOUNT/codex-skills-lab -Force"
+powershell -NoProfile -ExecutionPolicy Bypass -Command "irm https://raw.githubusercontent.com/Yu952705/protein_design_skill/main/bootstrap.ps1 | iex; Install-CodexSkillsFromGitHub -Repo Yu952705/protein_design_skill -Force"
 ```
 
 macOS / Linux / WSL:
 
 ```bash
-CODEX_SKILLS_REPO=YOUR_GITHUB_ACCOUNT/codex-skills-lab bash -c "$(curl -fsSL https://raw.githubusercontent.com/YOUR_GITHUB_ACCOUNT/codex-skills-lab/main/bootstrap.sh)"
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/Yu952705/protein_design_skill/main/bootstrap.sh)"
 ```
 
 ## 手动安装
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_ACCOUNT/codex-skills-lab.git
-cd codex-skills-lab
+git clone https://github.com/Yu952705/protein_design_skill.git
+cd protein_design_skill
 bash ./install.sh --force
 ```
 
@@ -74,4 +74,3 @@ bash ./install.sh --skill literature-search --skill pyrosetta-enzyme --force
 4. 课题组成员重新运行一键安装命令即可更新。
 
 默认不包含 `.system` 系统技能、`__pycache__` 和 `.pyc` 缓存文件。公开发布前建议补充合适的 LICENSE；课题组内部私有复用可直接使用。
-

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-REPO="${CODEX_SKILLS_REPO:-__REPOSITORY_FULL_NAME__}"
+REPO="${CODEX_SKILLS_REPO:-Yu952705/protein_design_skill}"
 BRANCH="${CODEX_SKILLS_BRANCH:-main}"
 
 if [[ -z "$REPO" || "$REPO" == "__REPOSITORY_FULL_NAME__" ]]; then
@@ -21,4 +21,3 @@ unzip -q "$zip_path" -d "$tmp_dir"
 repo_dir="$(find "$tmp_dir" -mindepth 1 -maxdepth 1 -type d | head -n 1)"
 
 bash "$repo_dir/install.sh" --force
-
